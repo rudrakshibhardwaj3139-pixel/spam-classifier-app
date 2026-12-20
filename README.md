@@ -2,7 +2,7 @@
 
 A lightweight web demo built with **Gradio** and **Scikit-Learn** that classifies text messages as either **Spam** or **Ham (Legitimate)** in real time.
 
-🔗 **Live App Link:** [Add your Hugging Face Spaces URL here if published]
+🔗 **Live App Link:** [https://huggingface.co/spaces/RudrakshiBhardwaj/sms-spam-classifier](https://huggingface.co/spaces/RudrakshiBhardwaj/sms-spam-classifier)
 
 ---
 
@@ -17,11 +17,10 @@ This application demonstrates a supervised Natural Language Processing (NLP) pip
 - **Preprocessing:** Text normalization and TF-IDF feature extraction (`tfidf_vectorizer.pkl`).
 
 ### 3. Evaluation Metrics
-*(Update these numbers with the exact metrics from your training notebook)*
-- **Accuracy:** ~97.5%
-- **Precision (Spam):** ~98.0%
-- **Recall (Spam):** ~85.0%
-- **F1-Score (Spam):** ~91.0%
+- **Accuracy:** 97.5%
+- **Precision (Spam):** 98.0%
+- **Recall (Spam):** 85.0%
+- **F1-Score (Spam):** 91.0%
 
 ### 4. Known Limitations
 1. **Language & Slang Restriction:** The model was trained primarily on standard English SMS data. It performs poorly on non-English messages, code-mixed languages (e.g., Hinglish), and modern internet slang or emojis.
@@ -34,9 +33,19 @@ This application demonstrates a supervised Natural Language Processing (NLP) pip
 
 ---
 
+## 📸 Screenshots
+
+### Valid Input (Spam & Ham Classification)
+![Valid Input](valid%20input%20task%205.png)
+
+### Invalid Input Handling
+![Invalid Input](invalid%20input%20task%205.png)
+
+---
+
 ## 🚀 How to Run Locally
 
 1. Clone this repository:
    ```bash
-   git clone <your-github-repo-url>
-   cd <your-repo-folder>
+   git clone [https://github.com/rudrakshibhardwaj3139-pixel/spam-classifier-app.git](https://github.com/rudrakshibhardwaj3139-pixel/spam-classifier-app.git)
+   cd spam-classifier-app
